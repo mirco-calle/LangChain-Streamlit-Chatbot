@@ -1,0 +1,12 @@
+# Queremos subir solo el archivo `tema1/streamlit_chatbotMirco.py`
+# (y dejar el README para documentar el uso).
+
+# Ignora todo por defecto
+*
+
+# Pero permite estos archivos/directorios necesarios para que el script quede visible
+!.gitignore
+!README.md
+!tema1/
+!tema1/streamlit_chatbotMirco.py
+
